@@ -1,0 +1,10 @@
+.sendrail-login-box:not([data-context="account"]) { max-width: 640px; }
+.sendrail-login-box [hidden] { display: none !important; }
+.sendrail-login-msg { padding: 8px 12px; border-left: 4px solid #00a32a; background: #f0f6f1; color: #1d2327; }
+.sendrail-login-msg.sendrail-login-error { border-left-color: #d63638; background: #fcf0f1; }
+.sendrail-login-codes pre { display: inline-block; margin: 0 0 8px; padding: 12px 16px; background: #f6f7f7; color: #1d2327; border: 1px solid #c3c4c7; font-size: 15px; line-height: 1.6; column-count: 2; column-gap: 32px; }
+.sendrail-login-box .button { margin: 0 6px 6px 0; vertical-align: middle; }
+.sendrail-login-box:not([data-context="account"]) input.sendrail-login-phone, .sendrail-login-box:not([data-context="account"]) input.sendrail-login-code { max-width: 100%; margin: 0 6px 6px 0; vertical-align: middle; }
+.sendrail-login-box[data-context="front"] input.sendrail-login-phone { width: 16em; }
+.sendrail-login-box[data-context="front"] input.sendrail-login-code { width: 8em; }
+.sendrail-login-box.is-busy { opacity: .6; pointer-events: none; }
